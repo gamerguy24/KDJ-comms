@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KDJ-3 Scanner Radio Charles Co.</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>KDJ-3 Scanner Radio Charles Co.</h1>
+        </header>
+        <div class="tab-container">
+            <button class="tab-button active" data-tab="scanner">Scanner Radio</button>
+            <button class="tab-button" data-tab="arcgis">Map View</button>
+        </div>
+        <div class="content-container">
+            <div id="scanner-tab" class="tab-content active">
+                <div id="loading">Loading content, please wait...</div>
+                <iframe id="content-frame" style="display: none;"></iframe>
+            </div>
+            <div id="arcgis-tab" class="tab-content">
+                <iframe id="arcgis-frame" src="https://experience.arcgis.com/experience/a854f9aaeb0b404498ba6634a8ee05f0/"></iframe>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
